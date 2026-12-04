@@ -1,0 +1,49 @@
+:root {
+  --green: #265f23;
+  --gold: #e8a21c;
+  --cream: #fbf8f1;
+  --mint: #e8f1e4;
+  --ink: #1f2a1f;
+  --muted: #5f6c5f;
+  --line: #d0deca;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.7;
+  color: var(--ink);
+  background: var(--cream);
+}
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; color: var(--green); line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 12px; }
+h2 { font-size: 1.6rem; margin: 48px 0 12px; }
+h3 { font-size: 1.15rem; margin: 0 0 6px; }
+a { color: var(--green); }
+.hero { background: var(--mint); padding: 40px 0; }
+.hero-grid { display: grid; gap: 28px; align-items: center; }
+.hero img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); }
+.lead { font-size: 1.15rem; margin: 0 0 10px; }
+.note { font-weight: 600; margin: 0; }
+.facts { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+.facts li { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+.facts strong { display: block; color: var(--green); font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; }
+.cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--gold); border-radius: 12px; padding: 16px 18px; }
+.card p { margin: 0; }
+.steps { padding-left: 22px; }
+.steps li { margin-bottom: 6px; }
+.small { font-size: .9rem; color: var(--muted); }
+.faq-q {
+  display: block; width: 100%; text-align: left; font: inherit; font-weight: 600;
+  background: #fff; color: var(--green); border: 1px solid var(--line); border-radius: 10px;
+  padding: 12px 16px; margin-top: 10px; cursor: pointer;
+}
+.faq-q:hover, .faq-q:focus-visible { border-color: var(--green); outline: none; }
+.faq-q[aria-expanded="true"] { background: var(--mint); }
+.faq-a { margin: 8px 4px 0; }
+footer { margin-top: 56px; padding: 28px 0 40px; border-top: 1px solid var(--line); font-size: .85rem; color: var(--muted); line-height: 1.6; }
+@media (min-width: 800px) {
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+}
