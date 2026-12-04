@@ -1,5 +1,7 @@
 # Doctor Taller Product Overview
 
+![Doctor Taller bottle of 60 vegan capsules for ages 8 to 18, with two capsules beside it](assets/doctor-taller-product-overview.jpg)
+
 A small static page that summarizes the Doctor Taller label: age range, ingredients, directions, and the everyday habits that matter most. Doctor Taller is a vegan daily capsule made by NuBest Nutrition for ages 8 to 18.
 
 Doctor Taller is a nutritional supplement. It is not a height treatment.
